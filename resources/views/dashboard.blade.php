@@ -1,0 +1,3 @@
+<x-layouts.student :title="__('Dashboard')">
+    ...
+</x-layouts.student>
